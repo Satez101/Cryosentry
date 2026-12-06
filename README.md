@@ -188,3 +188,11 @@ helping implement the improvements we chose. Every prompt is logged in
 All hardware assembly, wiring, data collection, testing, debugging and
 experimental evaluation were carried out by us. All results reported in the
 project paper come from our own physical rig.
+
+---
+
+## Team
+
+Built by the **CRYOSENTRY Team**, two students, for the IRIS National Fair
+2026-27 (Environmental Engineering). Both authors are named in the project
+paper and synopsis.
